@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Christmas Crafts for Veterans – Fundraiser</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fafafa;
+      margin: 0;
+      padding: 20px;
+      color: #222;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1, h2 {
+      color: #1a4b82;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 12px 18px;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .note {
+      background: #fff3c4;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #f7d96f;
+      margin-top: 12px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 0.85rem;
+      color: #666;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>🎄 Christmas Crafts for Veterans</h1>
+  <p>
+    Welcome! This fundraiser supports my Eagle Scout Service Project: building a Flag Retirement Drop-Off Box for the 
+    West Palm Beach VA Medical Center. All items are handmade by Scouts from Troop 125.
+  </p>
+
+  <h2>📆 Sales Schedule</h2>
+  <ul>
+    <li><strong>Restaurant Sales Begin:</strong> December 5</li>
+    <li><strong>Troop Orders Taken:</strong> Daily from December 4–15</li>
+    <li><strong>Troop Pickup Day:</strong> December 16</li>
+    <li><strong>Payment:</strong> Pay at order</li>
+  </ul>
+
+  <h2>🎁 Items for Sale</h2>
+  <ul>
+    <li><strong>Patriotic Painted Ornaments</strong> – $5 each or 2 for $8</li>
+    <li><strong>Hot Cocoa Gift Mugs</strong> – $6–$8</li>
+    <li><strong>Mason Jar Snow Globes</strong> – $8–$10</li>
+    <li><strong>Small Wooden Holiday Signs</strong> – $7–$12</li>
+  </ul>
+
+  <div class="note">
+    *Because each item is handmade, no two crafts will look exactly alike. Colors, shapes, and designs may vary slightly.*
+  </div>
+
+  <h2>📨 Order or Ask a Question</h2>
+  <p>
+    Click below to email me your order. Please include your name, items, quantity, and pickup location.
+  </p>
+
+  <a class="button"
+     href="mailto:YOUREMAIL@example.com?subject=Christmas%20Crafts%20for%20Veterans%20Order&body=Hi%20Albert,%0D%0A%0DI'd%20like%20to%20order%20some%20Christmas%20crafts.%0D%0A%0D%0AName:%0D%0AItems%20and%20Quantity:%0D%0APickup%20Location%20(Restaurant%20or%20Troop%20Meeting):%0D%0A%0D%0AThank%20you!">
+     Email to Order
+  </a>
+
+  <p style="margin-top:15px;">
+    Every order includes a thank-you letter for supporting local veterans.
+  </p>
+</div>
+
+<footer>
+  Christmas Crafts for Veterans • BSA Troop 125 • Eagle Scout Fundraiser
+</footer>
+
+</body>
+</html>
